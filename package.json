@@ -1,0 +1,32 @@
+{
+	"name": "ui-event-bus",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Monorepo for @ui-event-bus - Reactive, strongly-typed UI event system for Angular, React, and Vue.",
+	"author": "Z@mmiz",
+	"license": "MIT",
+	"type": "module",
+	"workspaces": [
+		"packages/*"
+	],
+	"scripts": {
+		"clean": "rimraf packages/*/dist node_modules package-lock.json",
+		"build": "npm run build:core && npm run build:angular && npm run build:react",
+		"build:core": "tsc -p packages/core/tsconfig.json",
+		"build:angular": "ng-packagr -p packages/angular/ng-package.json",
+		"build:react": "tsc -p packages/react/tsconfig.json",
+		"test": "echo 'No test runner configured yet.'"
+	},
+	"devDependencies": {
+		"@angular/compiler": "^17.3.12",
+		"@angular/compiler-cli": "^17.3.12",
+		"@types/react": "^18.3.10",
+		"@types/vue": "^2.0.0",
+		"ng-packagr": "^17.3.0",
+		"react": "^18.3.1",
+		"rimraf": "^5.0.5",
+		"rxjs": "^7.8.1",
+		"typescript": "^5.3.3",
+		"vue": "^3.5.22"
+	}
+}

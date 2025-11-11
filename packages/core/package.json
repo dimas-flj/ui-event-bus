@@ -1,0 +1,35 @@
+{
+	"name": "@ui-event-bus/core",
+	"version": "1.0.0",
+	"description": "Core independente de framework para gerenciamento de eventos DOM com RxJS.",
+	"author": "Difrali M/E",
+	"license": "MIT",
+	"sideEffects": false,
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": "./dist/index.js",
+			"require": "./dist/index.js",
+			"types": "./dist/index.d.ts"
+		}
+	},
+	"dependencies": {
+		"rxjs": "^7.8.1"
+	},
+	"devDependencies": {
+		"typescript": "~5.3.3",
+		"rimraf": "^6.0.0"
+	},
+	"scripts": {
+		"clean": "rimraf dist",
+		"build": "tsc -p tsconfig.json"
+	},
+	"keywords": [
+		"rxjs",
+		"event-bus",
+		"typescript",
+		"dom",
+		"framework-agnostic"
+	]
+}

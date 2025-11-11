@@ -1,0 +1,46 @@
+# ========================================
+# Exclude development files
+# ========================================
+src/
+tests/
+test/
+__tests__/
+__mocks__/
+examples/
+scripts/
+node_modules/
+coverage/
+.vscode/
+.idea/
+.git/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.tsbuildinfo
+*.swp
+*.swo
+
+# ========================================
+# Exclude build and config files
+# ========================================
+tsconfig.json
+tsconfig.base.json
+tsconfig.build.json
+angular.json
+*.config.js
+*.config.ts
+*.lock
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+README-ptBR.md
+
+# ========================================
+# Include only what's needed
+# ========================================
+# Keep built files and type declarations
+!/dist/
+!/package.json
+!/README.md
+!/LICENSE
